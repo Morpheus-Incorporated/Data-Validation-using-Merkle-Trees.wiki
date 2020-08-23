@@ -1,13 +1,15 @@
-**# Welcome to the Data-Validation-using-Merkle-Trees wiki!**
+# **Welcome to the Data-Validation-using-Merkle-Trees wiki!**
 
 ## **Contents:**
 
-**1) Hashing**
-**2) How blockchain data is Organised**
-**3) Block**
-**4) Bitcoin**
-**5) Merkle trees**
-**6) Time Complexity**
+
+1) ** Hashing**
+2) ** How blockchain data is Organised**
+3) ** Block**
+4) ** Bitcoin**
+5) ** Merkle trees**
+6) ** Time Complexity**
+
 
 ### **Hashing**
 
